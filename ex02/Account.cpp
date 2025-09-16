@@ -6,7 +6,7 @@
 /*   By: sklaokli <sklaokli@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/17 01:08:58 by sklaokli          #+#    #+#             */
-/*   Updated: 2025/09/17 03:35:34 by sklaokli         ###   ########.fr       */
+/*   Updated: 2025/09/17 04:14:32 by sklaokli         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -108,6 +108,7 @@ bool	Account::makeWithdrawal( int withdrawal )
 		std::cout << "refused" << std::endl;
 		return (false);
 	}
+
 	_amount -= withdrawal;
 	_totalAmount -= withdrawal;
 
